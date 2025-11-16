@@ -1,0 +1,8 @@
+16-11-2025 14:59:48.985 INFO: Incoming request | #1 | resource: / | HTTP Verb GET | request #1
+16-11-2025 14:59:49.437 INFO: Incoming request | #2 | resource: /favicon.ico | HTTP Verb GET | request #2
+16-11-2025 15:00:02.403 INFO: Incoming request | #3 | resource: / | HTTP Verb GET | request #3
+16-11-2025 15:00:02.820 INFO: Incoming request | #4 | resource: /favicon.ico | HTTP Verb GET | request #4
+16-11-2025 15:02:32.437 INFO: Incoming request | #1 | resource: /calculator/health | HTTP Verb GET | request #1
+16-11-2025 15:02:32.501 INFO: Incoming request | #2 | resource: /favicon.ico | HTTP Verb GET | request #2
+16-11-2025 15:02:46.984 INFO: Incoming request | #3 | resource: /calculator/stack/size | HTTP Verb GET | request #3
+16-11-2025 15:03:01.210 INFO: Incoming request | #4 | resource: /calculator/independent/calculate | HTTP Verb GET | request #4
